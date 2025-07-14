@@ -1,4 +1,5 @@
 ### Core functionalities
+* [nyqTables](https://github.com/Nyquisttt/nyquistt-helpers/wiki/nyqTables)
 * [nyqSequencer](https://github.com/Nyquisttt/nyquistt-helpers/wiki/nyqSequencer)
 ### Sub modules
 ### Config
