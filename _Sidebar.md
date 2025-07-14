@@ -3,3 +3,4 @@
 * [nyqSequencer](https://github.com/Nyquisttt/nyquistt-helpers/wiki/nyqSequencer)
 ### Sub modules
 ### Config
+* [Performance](https://github.com/Nyquisttt/nyquistt-helpers/wiki/Performance)
