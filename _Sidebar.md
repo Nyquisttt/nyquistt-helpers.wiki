@@ -10,3 +10,7 @@
 ### Config
 * [Performance](https://github.com/Nyquisttt/nyquistt-helpers/wiki/Performance)
 * [Configuration Parameters](https://github.com/Nyquisttt/nyquistt-helpers/wiki/Configuration)
+### Compendium
+* [Journals](https://github.com/Nyquisttt/nyquistt-helpers/wiki/Journals)
+* [Macros](https://github.com/Nyquisttt/nyquistt-helpers/wiki/Macros)
+* [Rolltables](https://github.com/Nyquisttt/nyquistt-helpers/wiki/Rolltables)
